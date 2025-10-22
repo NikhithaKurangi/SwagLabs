@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>random</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3868b151-f26a-43a9-8888-b9708a8b9615</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>aba1f4c4-5d5c-4fc4-99ec-df9cc06d4eed</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>aba1f4c4-5d5c-4fc4-99ec-df9cc06d4eed</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Username</value>
+      <variableId>92cc7ba3-a93e-461e-82b3-4e694beb47c2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>aba1f4c4-5d5c-4fc4-99ec-df9cc06d4eed</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Password</value>
+      <variableId>27aed759-af59-49c9-abd8-5be83ff371ec</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>92cc7ba3-a93e-461e-82b3-4e694beb47c2</id>
+      <masked>false</masked>
+      <name>Username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>27aed759-af59-49c9-abd8-5be83ff371ec</id>
+      <masked>false</masked>
+      <name>Password</name>
+   </variable>
+</TestCaseEntity>

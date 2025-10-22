@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Flow</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f49ed84b-07fc-4ff5-931a-3b4aef5a9d40</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>9b955e1f-d165-4cb0-a36f-aec9a4db2cec</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>9b955e1f-d165-4cb0-a36f-aec9a4db2cec</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Username</value>
+      <variableId>77bfad28-a06b-467d-8ca9-1c29fb8e60f0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>9b955e1f-d165-4cb0-a36f-aec9a4db2cec</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>Password</value>
+      <variableId>b05d4099-c5b1-4b68-ada4-5d191dafe94b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>77bfad28-a06b-467d-8ca9-1c29fb8e60f0</id>
+      <masked>false</masked>
+      <name>Username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>b05d4099-c5b1-4b68-ada4-5d191dafe94b</id>
+      <masked>false</masked>
+      <name>Password</name>
+   </variable>
+</TestCaseEntity>

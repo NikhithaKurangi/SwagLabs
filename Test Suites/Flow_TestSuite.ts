@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Flow_TestSuite</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>1bdeb7a2-1c58-48ba-943b-5240353708c0</testSuiteGuid>
+   <testCaseLink>
+      <guid>ab2766d4-553b-41ca-a7c8-c2012f0c8d4b</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/SwagLabs/Flow</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>188b2ab3-7d3a-4e90-8f7f-ddaa27775f56</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/LoginData</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>188b2ab3-7d3a-4e90-8f7f-ddaa27775f56</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Username</value>
+         <variableId>77bfad28-a06b-467d-8ca9-1c29fb8e60f0</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>188b2ab3-7d3a-4e90-8f7f-ddaa27775f56</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Password</value>
+         <variableId>b05d4099-c5b1-4b68-ada4-5d191dafe94b</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
